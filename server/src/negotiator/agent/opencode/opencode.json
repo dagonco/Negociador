@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "plugins": ["@telefonica/ai-sdlc-opencode-plugin-v2"],
+  "tools": {
+    "edit": false,
+    "write": false,
+    "shell": false,
+    "read": false,
+    "glob": false,
+    "grep": false,
+    "webfetch": false,
+    "websearch": false,
+    "skill": false,
+    "subagent": false,
+    "question": false,
+    "experimental_image_generate": false
+  },
+  "mcp": {
+    "negotiator": {"type": "remote", "url": "http://127.0.0.1:{env:NEGOTIATOR_PORT}/mcp", "enabled": true}
+  }
+}

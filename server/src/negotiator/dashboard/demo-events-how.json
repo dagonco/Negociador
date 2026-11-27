@@ -1,0 +1,610 @@
+[
+ {
+  "t": 0.0,
+  "event": {
+   "type": "reset"
+  }
+ },
+ {
+  "t": 0.2,
+  "event": {
+   "type": "screen",
+   "view": "how"
+  }
+ },
+ {
+  "t": 0.6,
+  "event": {
+   "type": "negotiation",
+   "service": null,
+   "holder": "David",
+   "source": "text",
+   "text": "Quiero fibra de un giga, tres líneas con datos ilimitados y las series",
+   "wishes": null,
+   "summary": null
+  }
+ },
+ {
+  "t": 2.2,
+  "event": {
+   "type": "negotiation",
+   "service": "telecom",
+   "holder": "David",
+   "source": "text",
+   "text": "Quiero fibra de un giga, tres líneas con datos ilimitados y las series",
+   "wishes": {
+    "fiber_mbps": 1000,
+    "mobile_lines": 3,
+    "mobile_data": "unlimited",
+    "tv": "series",
+    "max_permanence_months": 24,
+    "max_monthly_eur": null
+   },
+   "summary": "1 Gb · 3 líneas ilimitadas · TV con series"
+  }
+ },
+ {
+  "t": 2.6,
+  "event": {
+   "type": "tool_call",
+   "tool": "get_current_services",
+   "args": {},
+   "result": "3 contratos"
+  }
+ },
+ {
+  "t": 3.0,
+  "event": {
+   "type": "step",
+   "text": "Entendido: fibra de 1 Gb, tres líneas ilimitadas y series."
+  }
+ },
+ {
+  "t": 4.4,
+  "event": {
+   "type": "step",
+   "text": "Pido oferta a las cinco operadoras."
+  }
+ },
+ {
+  "t": 5.4,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-1",
+    "service": "telecom",
+    "company": "Mockvistar",
+    "kind": "catalog",
+    "kind_label": "Precio público",
+    "plan": "Fusión 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": null,
+      "monthly_eur": 95.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 0,
+    "one_off_eur": 0.0,
+    "one_off_note": null,
+    "total_12m_eur": 1140.0,
+    "signature": "signed-by:mockvistar:o-1",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 6.4,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-2",
+    "service": "telecom",
+    "company": "Mockafone",
+    "kind": "catalog",
+    "kind_label": "Precio público",
+    "plan": "One 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": null,
+      "monthly_eur": 85.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 0,
+    "one_off_eur": 180.0,
+    "one_off_note": "120 € de alta y 60 € por dejar tu permanencia actual",
+    "total_12m_eur": 1200.0,
+    "signature": "signed-by:mockafone:o-2",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 7.3,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-3",
+    "service": "telecom",
+    "company": "Mockafone",
+    "kind": "acquisition",
+    "kind_label": "Captación por portabilidad",
+    "plan": "One 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": 12,
+      "monthly_eur": 68.0
+     },
+     {
+      "from_month": 13,
+      "to_month": null,
+      "monthly_eur": 85.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 12,
+    "one_off_eur": 60.0,
+    "one_off_note": "60 € por dejar tu permanencia actual",
+    "total_12m_eur": 876.0,
+    "signature": "signed-by:mockafone:o-3",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 8.3,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-4",
+    "service": "telecom",
+    "company": "Mockrange",
+    "kind": "catalog",
+    "kind_label": "Precio público",
+    "plan": "Love 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": null,
+      "monthly_eur": 85.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 0,
+    "one_off_eur": 180.0,
+    "one_off_note": "120 € de alta y 60 € por dejar tu permanencia actual",
+    "total_12m_eur": 1200.0,
+    "signature": "signed-by:mockrange:o-4",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 9.2,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-5",
+    "service": "telecom",
+    "company": "Mockrange",
+    "kind": "acquisition",
+    "kind_label": "Captación por portabilidad",
+    "plan": "Love 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": 12,
+      "monthly_eur": 72.25
+     },
+     {
+      "from_month": 13,
+      "to_month": null,
+      "monthly_eur": 85.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 12,
+    "one_off_eur": 60.0,
+    "one_off_note": "60 € por dejar tu permanencia actual",
+    "total_12m_eur": 927.0,
+    "signature": "signed-by:mockrange:o-5",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 10.2,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-6",
+    "service": "telecom",
+    "company": "MásMock",
+    "kind": "catalog",
+    "kind_label": "Precio público",
+    "plan": "Total 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": null,
+      "monthly_eur": 77.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 0,
+    "one_off_eur": 160.0,
+    "one_off_note": "100 € de alta y 60 € por dejar tu permanencia actual",
+    "total_12m_eur": 1084.0,
+    "signature": "signed-by:masmock:o-6",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 11.1,
+  "event": {
+   "type": "offer",
+   "round": "first",
+   "offer": {
+    "id": "o-7",
+    "service": "telecom",
+    "company": "MásMock",
+    "kind": "acquisition",
+    "kind_label": "Captación por portabilidad",
+    "plan": "Total 3 líneas",
+    "pack": null,
+    "highlights": [
+     {
+      "label": "Fibra",
+      "value": "1 Gb"
+     },
+     {
+      "label": "Móvil",
+      "value": "3 líneas ilimitadas"
+     },
+     {
+      "label": "TV",
+      "value": "Series y cine"
+     }
+    ],
+    "monthly_schedule": [
+     {
+      "from_month": 1,
+      "to_month": 6,
+      "monthly_eur": 61.6
+     },
+     {
+      "from_month": 7,
+      "to_month": null,
+      "monthly_eur": 77.0
+     }
+    ],
+    "monthly_is_estimate": false,
+    "permanence_months": 12,
+    "one_off_eur": 60.0,
+    "one_off_note": "60 € por dejar tu permanencia actual",
+    "total_12m_eur": 891.6,
+    "signature": "signed-by:masmock:o-7",
+    "valid_until": "2026-11-28T10:00:00Z",
+    "current": false
+   }
+  }
+ },
+ {
+  "t": 12.1,
+  "event": {
+   "type": "no_offer",
+   "company": "Digimock",
+   "reason": "No ofrece televisión"
+  }
+ },
+ {
+  "t": 12.3,
+  "event": {
+   "type": "tool_call",
+   "tool": "request_offers",
+   "args": {
+    "service": "telecom",
+    "wishes": [
+     "fiber_mbps",
+     "mobile_data",
+     "mobile_lines",
+     "tv"
+    ]
+   },
+   "result": "7 ofertas, 0 excluidas, 1 sin oferta"
+  }
+ },
+ {
+  "t": 13.3,
+  "event": {
+   "type": "step",
+   "text": "Comparo las ofertas por lo que costarían el primer año."
+  }
+ },
+ {
+  "t": 15.1,
+  "event": {
+   "type": "step",
+   "text": "Mockvistar es tu compañía actual: le doy la oportunidad de retenerte."
+  }
+ },
+ {
+  "t": 16.9,
+  "event": {
+   "type": "counter_declined",
+   "company": "Mockvistar",
+   "reason": "Para mejorar la mejor oferta necesitaría un 24 % y su límite es un 15 %"
+  }
+ },
+ {
+  "t": 17.0,
+  "event": {
+   "type": "tool_call",
+   "tool": "request_counteroffers",
+   "args": {},
+   "result": "sin contraofertas, 1 no llega"
+  }
+ },
+ {
+  "t": 18.3,
+  "event": {
+   "type": "step",
+   "text": "La mejor opción es Mockafone. Te la propongo en el móvil."
+  }
+ },
+ {
+  "t": 19.0,
+  "event": {
+   "type": "tool_call",
+   "tool": "propose",
+   "args": {
+    "why": "Mockvistar es tu compañía actual."
+   },
+   "error": "Send exactly one of offer_id (one service) or combination_id (energy)."
+  }
+ },
+ {
+  "t": 19.8,
+  "event": {
+   "type": "proposal",
+   "proposal": {
+    "id": "p-8",
+    "service": "telecom",
+    "wishes_summary": "1 Gb · 3 líneas ilimitadas · TV con series",
+    "kind": "single",
+    "title": "Mockafone, One 3 líneas",
+    "changes": [
+     {
+      "service": "telecom",
+      "before": {
+       "kind": "telecom",
+       "company": "Mockvistar",
+       "plan": "Fusión 2 líneas",
+       "highlights": [
+        {
+         "label": "Fibra",
+         "value": "1 Gb"
+        },
+        {
+         "label": "Móvil",
+         "value": "2 líneas ilimitadas"
+        },
+        {
+         "label": "TV",
+         "value": "Sin TV"
+        }
+       ],
+       "monthly_eur": 68.0,
+       "monthly_schedule": [
+        {
+         "from_month": 1,
+         "to_month": null,
+         "monthly_eur": 68.0
+        }
+       ],
+       "monthly_is_estimate": false,
+       "permanence_note": "Te quedan 6 meses de permanencia",
+       "pack_note": null
+      },
+      "after": {
+       "id": "o-3",
+       "service": "telecom",
+       "company": "Mockafone",
+       "kind": "acquisition",
+       "kind_label": "Captación por portabilidad",
+       "plan": "One 3 líneas",
+       "pack": null,
+       "highlights": [
+        {
+         "label": "Fibra",
+         "value": "1 Gb"
+        },
+        {
+         "label": "Móvil",
+         "value": "3 líneas ilimitadas"
+        },
+        {
+         "label": "TV",
+         "value": "Series y cine"
+        }
+       ],
+       "monthly_schedule": [
+        {
+         "from_month": 1,
+         "to_month": 12,
+         "monthly_eur": 68.0
+        },
+        {
+         "from_month": 13,
+         "to_month": null,
+         "monthly_eur": 85.0
+        }
+       ],
+       "monthly_is_estimate": false,
+       "permanence_months": 12,
+       "one_off_eur": 60.0,
+       "one_off_note": "60 € por dejar tu permanencia actual",
+       "total_12m_eur": 876.0,
+       "signature": "signed-by:mockafone:o-3",
+       "valid_until": "2026-11-28T10:00:00Z"
+      },
+      "difference_12m_eur": 60.0
+     }
+    ],
+    "before_monthly_eur": 68.0,
+    "after_monthly_eur": 68.0,
+    "monthly_is_estimate": false,
+    "before_total_12m_eur": 816.0,
+    "after_total_12m_eur": 876.0,
+    "difference_12m_eur": 60.0,
+    "contrast": null,
+    "why": "Tienes la tercera línea y las series por 68 € al mes el primer año y 85 € después; Mockvistar no ha podido igualarlo.",
+    "negotiation_note": "La mejor de 7 ofertas firmes. Mockvistar ha intentado retenerte, pero no llega.",
+    "seals": [
+     {
+      "kind": "identity",
+      "title": "Eres tú",
+      "detail": "La red confirma que autorizas desde la SIM del titular."
+     },
+     {
+      "kind": "authentic_offer",
+      "title": "Oferta auténtica",
+      "detail": "Firmada por Mockafone y firme durante 24 horas."
+     },
+     {
+      "kind": "within_limits",
+      "title": "Tu agente no se sale",
+      "detail": "Respeta tus límites y nada se contrata sin tu toque."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "t": 19.9,
+  "event": {
+   "type": "tool_call",
+   "tool": "propose",
+   "args": {
+    "why": "Tienes la tercera línea y las series por 68 € al mes el primer año y 85 € despu…",
+    "offer_id": "o-3"
+   },
+   "result": "Propuesta enviada al móvil"
+  }
+ },
+ {
+  "t": 25.8,
+  "event": {
+   "type": "authorized",
+   "proposal_id": "p-8",
+   "company": "Mockafone"
+  }
+ }
+]

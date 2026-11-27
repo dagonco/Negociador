@@ -1,0 +1,43 @@
+[
+ {
+  "t": 0,
+  "event": {
+   "type": "reset"
+  }
+ },
+ {
+  "t": 0.6,
+  "event": {
+   "type": "negotiation",
+   "service": null,
+   "holder": "David",
+   "source": "text",
+   "text": "bájame la factura",
+   "wishes": null,
+   "summary": null
+  }
+ },
+ {
+  "t": 2.0,
+  "event": {
+   "type": "tool_call",
+   "tool": "get_current_services",
+   "args": {},
+   "result": "3 contratos"
+  }
+ },
+ {
+  "t": 2.8,
+  "event": {
+   "type": "step",
+   "text": "Miro lo que tienes contratado."
+  }
+ },
+ {
+  "t": 4.5,
+  "event": {
+   "type": "unclear",
+   "message": "No sé qué servicio quieres negociar. Dime uno cada vez, por ejemplo «bájame la luz»."
+  }
+ }
+]

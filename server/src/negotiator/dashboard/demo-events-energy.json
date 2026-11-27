@@ -1,0 +1,4593 @@
+{
+ "a": [
+  {
+   "t": 0.0,
+   "event": {
+    "type": "reset"
+   }
+  },
+  {
+   "t": 0.6,
+   "event": {
+    "type": "negotiation",
+    "service": null,
+    "holder": "David",
+    "source": "text",
+    "text": "Quiero negociar la luz y el gas juntos",
+    "wishes": null,
+    "summary": null
+   }
+  },
+  {
+   "t": 2.2,
+   "event": {
+    "type": "negotiation",
+    "service": "energy",
+    "holder": "David",
+    "source": "text",
+    "text": "Quiero negociar la luz y el gas juntos",
+    "wishes": {
+     "renewable_only": false,
+     "accept_indexed": false,
+     "max_permanence_months": 24,
+     "adjust_power": true,
+     "consumption_months": 12
+    },
+    "summary": "Luz y gas · precio fijo · potencia ajustable"
+   }
+  },
+  {
+   "t": 3.0,
+   "event": {
+    "type": "step",
+    "text": "Entendido: luz y gas juntos, precio fijo y potencia ajustable."
+   }
+  },
+  {
+   "t": 4.4,
+   "event": {
+    "type": "step",
+    "text": "Pido a cada compañía su luz, su gas y su pack de luz y gas."
+   }
+  },
+  {
+   "t": 5.4,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-1",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Precio Único",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,165 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 98.67
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1183.99,
+     "signature": "signed-by:mockerdrola:o-1",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 5.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-2",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,222 / 0,158 / 0,108 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 93.74
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1124.92,
+     "signature": "signed-by:mockerdrola:o-2",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 6.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-11",
+     "service": "gas",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0635 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "9,20 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 65.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 783.45,
+     "signature": "signed-by:mockerdrola:o-11",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": true
+    }
+   }
+  },
+  {
+   "t": 6.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-18",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Tres Tramos",
+     "pack": {
+      "id": "k-17",
+      "name": "Pack Luz y Gas"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2109 / 0,1501 / 0,1026 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Luz y Gas: luz y gas con Mockerdrola"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.84
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1078.06,
+     "signature": "signed-by:mockerdrola:o-18",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 6.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-19",
+     "service": "gas",
+     "company": "Mockerdrola",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Tarifa Fija",
+     "pack": {
+      "id": "k-17",
+      "name": "Pack Luz y Gas"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0571 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "9,20 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Luz y Gas: luz y gas con Mockerdrola"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 60.09
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 721.1,
+     "signature": "signed-by:mockerdrola:o-19",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-3",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,152 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.19
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1094.3,
+     "signature": "signed-by:falsesa:o-3",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.9,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-4",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,212 / 0,145 / 0,100 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.76,
+     "signature": "signed-by:falsesa:o-4",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.2,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-5",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Verde",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,150 / 0,104 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.92
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1079.03,
+     "signature": "signed-by:falsesa:o-5",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.5,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-6",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Mercado",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Indexado (mercado + 0,015 €/kWh)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.8,
+     "signature": "signed-by:falsesa:o-6",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-12",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Fijo",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,060 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 61.6
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 739.19,
+     "signature": "signed-by:falsesa:o-12",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 9.1,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-21",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Tres Tramos",
+     "pack": {
+      "id": "k-20",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,1993 / 0,1363 / 0,094 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.59
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1003.07,
+     "signature": "signed-by:falsesa:o-21",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 9.4,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-22",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Fijo",
+     "pack": {
+      "id": "k-20",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0534 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 56.24
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 674.89,
+     "signature": "signed-by:falsesa:o-22",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.4,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-7",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,145 / 0,098 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 85.33
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1023.95,
+     "signature": "signed-by:fakturgy:o-7",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-8",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro Verde 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,228 / 0,158 / 0,110 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.63
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1099.53,
+     "signature": "signed-by:fakturgy:o-8",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-13",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0573 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 58.68
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 704.17,
+     "signature": "signed-by:fakturgy:o-13",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-24",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Ahorro 12",
+     "pack": {
+      "id": "k-23",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2085 / 0,1406 / 0,0951 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.13
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 997.54,
+     "signature": "signed-by:fakturgy:o-24",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-25",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Ahorro 12",
+     "pack": {
+      "id": "k-23",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0562 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.79
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 693.45,
+     "signature": "signed-by:fakturgy:o-25",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 12.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-9",
+     "service": "electricity",
+     "company": "Repsmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Energía Barata 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,1335 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.89
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1006.64,
+     "signature": "signed-by:repsmock:o-9",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 13.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-15",
+     "service": "gas",
+     "company": "Galmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Sin Permanencia",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,056 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,00 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.75
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 692.95,
+     "signature": "signed-by:galmock:o-15",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 14.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-16",
+     "service": "gas",
+     "company": "Fakenosa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Precio Fijo 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,053 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "6,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 53.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 647.75,
+     "signature": "signed-by:fakenosa:o-16",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 15.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-10",
+     "service": "electricity",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "PVPC (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "PVPC (regulado)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 81.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 975.43,
+     "signature": "signed-by:reference:o-10",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 15.9,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-14",
+     "service": "gas",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "TUR 2 (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "TUR (regulada, se revisa cada trimestre)"
+      },
+      {
+       "label": "Término fijo",
+       "value": "5,66 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 46.44
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 557.24,
+     "signature": "signed-by:reference:o-14",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 16.9,
+   "event": {
+    "type": "excluded",
+    "company": "Falsesa",
+    "offer_id": "o-6",
+    "service": "electricity",
+    "pack": null,
+    "reason": "El precio sigue al mercado mayorista y no has aceptado tarifas indexadas"
+   }
+  },
+  {
+   "t": 17.2,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-10",
+    "service": "electricity",
+    "pack": null,
+    "reason": "El precio sigue al mercado mayorista y no has aceptado tarifas indexadas"
+   }
+  },
+  {
+   "t": 17.5,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-14",
+    "service": "gas",
+    "pack": null,
+    "reason": "El precio regulado se revisa cada trimestre y no has aceptado tarifas indexadas o reguladas"
+   }
+  },
+  {
+   "t": 18.5,
+   "event": {
+    "type": "combinations",
+    "round": "first",
+    "today_total_12m_eur": 2026.16,
+    "today_monthly_eur": 168.85,
+    "combinations": [
+     {
+      "id": "c-26",
+      "rank": 1,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Repsmock y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-9",
+        "company": "Repsmock",
+        "plan": "Tarifa Energía Barata 12",
+        "monthly_eur": 83.89,
+        "total_12m_eur": 1006.64
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-16",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 137.87,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1654.39,
+      "difference_12m_eur": -371.77,
+      "behind_best_eur": 0.0,
+      "current": false
+     },
+     {
+      "id": "c-27",
+      "rank": 2,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-21",
+        "company": "Falsesa",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 83.59,
+        "total_12m_eur": 1003.07
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-22",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 139.83,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1677.96,
+      "difference_12m_eur": -348.2,
+      "behind_best_eur": 23.57,
+      "current": false
+     },
+     {
+      "id": "c-28",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-24",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro 12",
+        "monthly_eur": 83.13,
+        "total_12m_eur": 997.54
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-25",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 140.92,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1690.99,
+      "difference_12m_eur": -335.17,
+      "behind_best_eur": 36.6,
+      "current": false
+     },
+     {
+      "id": "c-29",
+      "rank": 4,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Luz y Gas de Mockerdrola",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-18",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 89.84,
+        "total_12m_eur": 1078.06
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-19",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "monthly_eur": 60.09,
+        "total_12m_eur": 721.1
+       }
+      ],
+      "monthly_eur": 149.93,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1799.16,
+      "difference_12m_eur": -227.0,
+      "behind_best_eur": 144.77,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-27",
+    "best_split_id": "c-26",
+    "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa)."
+   }
+  },
+  {
+   "t": 20.1,
+   "event": {
+    "type": "step",
+    "text": "El mejor pack es el Pack Dúo de Falsesa (1.677,96 € el primer año); por separado, luz con Repsmock y gas con Fakenosa (1.654,39 €)."
+   }
+  },
+  {
+   "t": 22.1,
+   "event": {
+    "type": "step",
+    "text": "Pido a Mockerdrola que mejore su oferta."
+   }
+  },
+  {
+   "t": 23.9,
+   "event": {
+    "type": "counter_declined",
+    "company": "Mockerdrola",
+    "reason": "Para mejorar la mejor oferta necesitaría un 10,5 % y su límite es un 10 %"
+   }
+  },
+  {
+   "t": 24.9,
+   "event": {
+    "type": "combinations",
+    "round": "counter",
+    "today_total_12m_eur": 2026.16,
+    "today_monthly_eur": 168.85,
+    "combinations": [
+     {
+      "id": "c-26",
+      "rank": 1,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Repsmock y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-9",
+        "company": "Repsmock",
+        "plan": "Tarifa Energía Barata 12",
+        "monthly_eur": 83.89,
+        "total_12m_eur": 1006.64
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-16",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 137.87,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1654.39,
+      "difference_12m_eur": -371.77,
+      "behind_best_eur": 0.0,
+      "current": false
+     },
+     {
+      "id": "c-27",
+      "rank": 2,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-21",
+        "company": "Falsesa",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 83.59,
+        "total_12m_eur": 1003.07
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-22",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 139.83,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1677.96,
+      "difference_12m_eur": -348.2,
+      "behind_best_eur": 23.57,
+      "current": false
+     },
+     {
+      "id": "c-28",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-24",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro 12",
+        "monthly_eur": 83.13,
+        "total_12m_eur": 997.54
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-25",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 140.92,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1690.99,
+      "difference_12m_eur": -335.17,
+      "behind_best_eur": 36.6,
+      "current": false
+     },
+     {
+      "id": "c-29",
+      "rank": 4,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Luz y Gas de Mockerdrola",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-18",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 89.84,
+        "total_12m_eur": 1078.06
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-19",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "monthly_eur": 60.09,
+        "total_12m_eur": 721.1
+       }
+      ],
+      "monthly_eur": 149.93,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1799.16,
+      "difference_12m_eur": -227.0,
+      "behind_best_eur": 144.77,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-27",
+    "best_split_id": "c-26",
+    "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa)."
+   }
+  },
+  {
+   "t": 26.3,
+   "event": {
+    "type": "step",
+    "text": "La mejor combinación es luz con Repsmock y gas con Fakenosa. Te la propongo en el móvil."
+   }
+  },
+  {
+   "t": 28.3,
+   "event": {
+    "type": "proposal",
+    "proposal": {
+     "id": "p-34",
+     "service": "energy",
+     "wishes_summary": "Luz y gas · precio fijo · potencia ajustable",
+     "kind": "split",
+     "title": "Luz con Repsmock y gas con Fakenosa",
+     "changes": [
+      {
+       "service": "electricity",
+       "before": {
+        "kind": "electricity",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Precio Único",
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,165 €/kWh"
+         },
+         {
+          "label": "Potencia",
+          "value": "4,6 kW"
+         },
+         {
+          "label": "Origen",
+          "value": "No renovable"
+         }
+        ],
+        "monthly_eur": 103.56,
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 103.56
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_note": null,
+        "pack_note": null
+       },
+       "after": {
+        "id": "o-9",
+        "service": "electricity",
+        "company": "Repsmock",
+        "kind": "catalog",
+        "kind_label": "Precio público",
+        "plan": "Tarifa Energía Barata 12",
+        "pack": null,
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,1335 €/kWh"
+         },
+         {
+          "label": "Potencia",
+          "value": "3,45 kW (hoy 4,6 kW)"
+         },
+         {
+          "label": "Origen",
+          "value": "No renovable"
+         }
+        ],
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 83.89
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_months": 12,
+        "one_off_eur": 0.0,
+        "one_off_note": null,
+        "total_12m_eur": 1006.64,
+        "signature": "signed-by:repsmock:o-9",
+        "valid_until": "2026-11-28T10:00:00Z"
+       },
+       "difference_12m_eur": -236.07
+      },
+      {
+       "service": "gas",
+       "before": {
+        "kind": "gas",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,0635 €/kWh"
+         },
+         {
+          "label": "Término fijo",
+          "value": "9,20 €/mes"
+         },
+         {
+          "label": "Consumo",
+          "value": "8.052 kWh al año, 63 % calefacción"
+         }
+        ],
+        "monthly_eur": 65.29,
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 65.29
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_note": null,
+        "pack_note": null
+       },
+       "after": {
+        "id": "o-16",
+        "service": "gas",
+        "company": "Fakenosa",
+        "kind": "catalog",
+        "kind_label": "Precio público",
+        "plan": "Gas Precio Fijo 12",
+        "pack": null,
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,053 €/kWh"
+         },
+         {
+          "label": "Término fijo",
+          "value": "6,90 €/mes"
+         },
+         {
+          "label": "Consumo",
+          "value": "8.052 kWh al año, 63 % calefacción"
+         }
+        ],
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 53.98
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_months": 12,
+        "one_off_eur": 0.0,
+        "one_off_note": null,
+        "total_12m_eur": 647.75,
+        "signature": "signed-by:fakenosa:o-16",
+        "valid_until": "2026-11-28T10:00:00Z"
+       },
+       "difference_12m_eur": -135.7
+      }
+     ],
+     "before_monthly_eur": 168.85,
+     "after_monthly_eur": 137.87,
+     "monthly_is_estimate": true,
+     "before_total_12m_eur": 2026.16,
+     "after_total_12m_eur": 1654.39,
+     "difference_12m_eur": -371.77,
+     "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa).",
+     "why": "Pagas unos 138 € al mes entre luz y gas, con la potencia bajada a 3,45 kW y 12 meses de permanencia en los dos. Por separado sale mejor que cualquier pack, y Mockerdrola no ha podido igualarlo.",
+     "negotiation_note": "La mejor de 4 combinaciones de luz y gas. Mockerdrola ha intentado retenerte, pero no llega.",
+     "seals": [
+      {
+       "kind": "identity",
+       "title": "Eres tú",
+       "detail": "La red confirma que autorizas desde la SIM del titular."
+      },
+      {
+       "kind": "authentic_offer",
+       "title": "Oferta auténtica",
+       "detail": "Firmadas por Repsmock y Fakenosa y firmes durante 24 horas."
+      },
+      {
+       "kind": "within_limits",
+       "title": "Tu agente no se sale",
+       "detail": "Respeta tus límites y nada se contrata sin tu toque."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": 34.3,
+   "event": {
+    "type": "authorized",
+    "proposal_id": "p-34",
+    "company": "Repsmock y Fakenosa"
+   }
+  }
+ ],
+ "d": [
+  {
+   "t": 0.0,
+   "event": {
+    "type": "reset"
+   }
+  },
+  {
+   "t": 0.6,
+   "event": {
+    "type": "negotiation",
+    "service": null,
+    "holder": "David",
+    "source": "text",
+    "text": "Quiero la luz y el gas juntos, que sea energía renovable",
+    "wishes": null,
+    "summary": null
+   }
+  },
+  {
+   "t": 2.2,
+   "event": {
+    "type": "negotiation",
+    "service": "energy",
+    "holder": "David",
+    "source": "text",
+    "text": "Quiero la luz y el gas juntos, que sea energía renovable",
+    "wishes": {
+     "renewable_only": true,
+     "accept_indexed": false,
+     "max_permanence_months": 24,
+     "adjust_power": true,
+     "consumption_months": 12
+    },
+    "summary": "Luz y gas · solo renovable · precio fijo · potencia ajustable"
+   }
+  },
+  {
+   "t": 3.0,
+   "event": {
+    "type": "step",
+    "text": "Entendido: luz y gas juntos, precio fijo, solo renovable y potencia ajustable."
+   }
+  },
+  {
+   "t": 4.4,
+   "event": {
+    "type": "step",
+    "text": "Pido a cada compañía su luz, su gas y su pack de luz y gas."
+   }
+  },
+  {
+   "t": 5.4,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-1",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Precio Único",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,165 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 98.67
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1183.99,
+     "signature": "signed-by:mockerdrola:o-1",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 5.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-2",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,222 / 0,158 / 0,108 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 93.74
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1124.92,
+     "signature": "signed-by:mockerdrola:o-2",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 6.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-11",
+     "service": "gas",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0635 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "9,20 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 65.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 783.45,
+     "signature": "signed-by:mockerdrola:o-11",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": true
+    }
+   }
+  },
+  {
+   "t": 7.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-3",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,152 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.19
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1094.3,
+     "signature": "signed-by:falsesa:o-3",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-4",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,212 / 0,145 / 0,100 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.76,
+     "signature": "signed-by:falsesa:o-4",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-5",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Verde",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,150 / 0,104 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.92
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1079.03,
+     "signature": "signed-by:falsesa:o-5",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.9,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-6",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Mercado",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Indexado (mercado + 0,015 €/kWh)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.8,
+     "signature": "signed-by:falsesa:o-6",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.2,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-12",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Fijo",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,060 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 61.6
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 739.19,
+     "signature": "signed-by:falsesa:o-12",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.5,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-18",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Verde",
+     "pack": {
+      "id": "k-17",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2021 / 0,141 / 0,0978 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 85.42
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1025.0,
+     "signature": "signed-by:falsesa:o-18",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-19",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Fijo",
+     "pack": {
+      "id": "k-17",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0534 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 56.24
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 674.89,
+     "signature": "signed-by:falsesa:o-19",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 9.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-7",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,145 / 0,098 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 85.33
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1023.95,
+     "signature": "signed-by:fakturgy:o-7",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.1,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-8",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro Verde 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,228 / 0,158 / 0,110 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.63
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1099.53,
+     "signature": "signed-by:fakturgy:o-8",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.4,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-13",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0573 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 58.68
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 704.17,
+     "signature": "signed-by:fakturgy:o-13",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-21",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Ahorro Verde 12",
+     "pack": {
+      "id": "k-20",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2212 / 0,1533 / 0,1067 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.25
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1071.0,
+     "signature": "signed-by:fakturgy:o-21",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-22",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Ahorro 12",
+     "pack": {
+      "id": "k-20",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0562 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.79
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 693.45,
+     "signature": "signed-by:fakturgy:o-22",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 12.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-9",
+     "service": "electricity",
+     "company": "Repsmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Energía Barata 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,1335 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.89
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1006.64,
+     "signature": "signed-by:repsmock:o-9",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 13.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-15",
+     "service": "gas",
+     "company": "Galmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Sin Permanencia",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,056 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,00 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.75
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 692.95,
+     "signature": "signed-by:galmock:o-15",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 14.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-16",
+     "service": "gas",
+     "company": "Fakenosa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Precio Fijo 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,053 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "6,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 53.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 647.75,
+     "signature": "signed-by:fakenosa:o-16",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 15.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-10",
+     "service": "electricity",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "PVPC (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "PVPC (regulado)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW (hoy 4,6 kW)"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 81.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 975.43,
+     "signature": "signed-by:reference:o-10",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 15.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-14",
+     "service": "gas",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "TUR 2 (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "TUR (regulada, se revisa cada trimestre)"
+      },
+      {
+       "label": "Término fijo",
+       "value": "5,66 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 46.44
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 557.24,
+     "signature": "signed-by:reference:o-14",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 16.3,
+   "event": {
+    "type": "excluded",
+    "company": "Mockerdrola",
+    "offer_id": "o-1",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 16.6,
+   "event": {
+    "type": "excluded",
+    "company": "Mockerdrola",
+    "offer_id": "o-2",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 16.9,
+   "event": {
+    "type": "excluded",
+    "company": "Falsesa",
+    "offer_id": "o-3",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 17.2,
+   "event": {
+    "type": "excluded",
+    "company": "Falsesa",
+    "offer_id": "o-4",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 17.5,
+   "event": {
+    "type": "excluded",
+    "company": "Falsesa",
+    "offer_id": "o-6",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 17.8,
+   "event": {
+    "type": "excluded",
+    "company": "Fakturgy",
+    "offer_id": "o-7",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 18.1,
+   "event": {
+    "type": "excluded",
+    "company": "Repsmock",
+    "offer_id": "o-9",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 18.4,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-10",
+    "service": "electricity",
+    "pack": null,
+    "reason": "No tiene certificado de origen 100 % renovable"
+   }
+  },
+  {
+   "t": 18.7,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-14",
+    "service": "gas",
+    "pack": null,
+    "reason": "El precio regulado se revisa cada trimestre y no has aceptado tarifas indexadas o reguladas"
+   }
+  },
+  {
+   "t": 19.7,
+   "event": {
+    "type": "combinations",
+    "round": "first",
+    "today_total_12m_eur": 2026.16,
+    "today_monthly_eur": 168.85,
+    "combinations": [
+     {
+      "id": "c-23",
+      "rank": 1,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-18",
+        "company": "Falsesa",
+        "plan": "Tarifa Verde",
+        "monthly_eur": 85.42,
+        "total_12m_eur": 1025.0
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-19",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 141.66,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1699.89,
+      "difference_12m_eur": -326.27,
+      "behind_best_eur": 0.0,
+      "current": false
+     },
+     {
+      "id": "c-24",
+      "rank": 2,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Falsesa y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-5",
+        "company": "Falsesa",
+        "plan": "Tarifa Verde",
+        "monthly_eur": 89.92,
+        "total_12m_eur": 1079.03
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-16",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 143.9,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1726.78,
+      "difference_12m_eur": -299.38,
+      "behind_best_eur": 26.89,
+      "current": false
+     },
+     {
+      "id": "c-25",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-21",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro Verde 12",
+        "monthly_eur": 89.25,
+        "total_12m_eur": 1071.0
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-22",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 147.04,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1764.45,
+      "difference_12m_eur": -261.71,
+      "behind_best_eur": 64.56,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-23",
+    "best_split_id": "c-24",
+    "contrast": "El Pack Dúo de Falsesa ahorra 26,89 € al año frente a la mejor opción por separado."
+   }
+  },
+  {
+   "t": 21.3,
+   "event": {
+    "type": "step",
+    "text": "El mejor pack es el Pack Dúo de Falsesa (1.699,89 € el primer año); por separado, luz con Falsesa y gas con Fakenosa (1.726,78 €)."
+   }
+  },
+  {
+   "t": 23.3,
+   "event": {
+    "type": "step",
+    "text": "Pido a Mockerdrola que mejore su oferta."
+   }
+  },
+  {
+   "t": 24.3,
+   "event": {
+    "type": "combinations",
+    "round": "counter",
+    "today_total_12m_eur": 2026.16,
+    "today_monthly_eur": 168.85,
+    "combinations": [
+     {
+      "id": "c-23",
+      "rank": 1,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-18",
+        "company": "Falsesa",
+        "plan": "Tarifa Verde",
+        "monthly_eur": 85.42,
+        "total_12m_eur": 1025.0
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-19",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 141.66,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1699.89,
+      "difference_12m_eur": -326.27,
+      "behind_best_eur": 0.0,
+      "current": false
+     },
+     {
+      "id": "c-24",
+      "rank": 2,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Falsesa y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-5",
+        "company": "Falsesa",
+        "plan": "Tarifa Verde",
+        "monthly_eur": 89.92,
+        "total_12m_eur": 1079.03
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-16",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 143.9,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1726.78,
+      "difference_12m_eur": -299.38,
+      "behind_best_eur": 26.89,
+      "current": false
+     },
+     {
+      "id": "c-25",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-21",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro Verde 12",
+        "monthly_eur": 89.25,
+        "total_12m_eur": 1071.0
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-22",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 147.04,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1764.45,
+      "difference_12m_eur": -261.71,
+      "behind_best_eur": 64.56,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-23",
+    "best_split_id": "c-24",
+    "contrast": "El Pack Dúo de Falsesa ahorra 26,89 € al año frente a la mejor opción por separado."
+   }
+  },
+  {
+   "t": 25.7,
+   "event": {
+    "type": "step",
+    "text": "La mejor combinación es Pack Dúo de Falsesa. Te la propongo en el móvil."
+   }
+  },
+  {
+   "t": 27.7,
+   "event": {
+    "type": "proposal",
+    "proposal": {
+     "id": "p-29",
+     "service": "energy",
+     "wishes_summary": "Luz y gas · solo renovable · precio fijo · potencia ajustable",
+     "kind": "pack",
+     "title": "Pack Dúo de Falsesa",
+     "changes": [
+      {
+       "service": "electricity",
+       "before": {
+        "kind": "electricity",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Precio Único",
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,165 €/kWh"
+         },
+         {
+          "label": "Potencia",
+          "value": "4,6 kW"
+         },
+         {
+          "label": "Origen",
+          "value": "No renovable"
+         }
+        ],
+        "monthly_eur": 103.56,
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 103.56
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_note": null,
+        "pack_note": null
+       },
+       "after": {
+        "id": "o-18",
+        "service": "electricity",
+        "company": "Falsesa",
+        "kind": "pack",
+        "kind_label": "Pack luz y gas",
+        "plan": "Tarifa Verde",
+        "pack": {
+         "id": "k-17",
+         "name": "Pack Dúo"
+        },
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Tres tramos 0,2021 / 0,141 / 0,0978 €/kWh"
+         },
+         {
+          "label": "Potencia",
+          "value": "3,45 kW (hoy 4,6 kW)"
+         },
+         {
+          "label": "Origen",
+          "value": "Renovable"
+         },
+         {
+          "label": "Pack",
+          "value": "Pack Dúo: luz y gas con Falsesa"
+         }
+        ],
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 85.42
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_months": 0,
+        "one_off_eur": 0.0,
+        "one_off_note": null,
+        "total_12m_eur": 1025.0,
+        "signature": "signed-by:falsesa:o-18",
+        "valid_until": "2026-11-28T10:00:00Z"
+       },
+       "difference_12m_eur": -217.71
+      },
+      {
+       "service": "gas",
+       "before": {
+        "kind": "gas",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,0635 €/kWh"
+         },
+         {
+          "label": "Término fijo",
+          "value": "9,20 €/mes"
+         },
+         {
+          "label": "Consumo",
+          "value": "8.052 kWh al año, 63 % calefacción"
+         }
+        ],
+        "monthly_eur": 65.29,
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 65.29
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_note": null,
+        "pack_note": null
+       },
+       "after": {
+        "id": "o-19",
+        "service": "gas",
+        "company": "Falsesa",
+        "kind": "pack",
+        "kind_label": "Pack luz y gas",
+        "plan": "Gas Fijo",
+        "pack": {
+         "id": "k-17",
+         "name": "Pack Dúo"
+        },
+        "highlights": [
+         {
+          "label": "Precio",
+          "value": "Fijo 0,0534 €/kWh"
+         },
+         {
+          "label": "Término fijo",
+          "value": "8,50 €/mes"
+         },
+         {
+          "label": "Consumo",
+          "value": "8.052 kWh al año, 63 % calefacción"
+         },
+         {
+          "label": "Pack",
+          "value": "Pack Dúo: luz y gas con Falsesa"
+         }
+        ],
+        "monthly_schedule": [
+         {
+          "from_month": 1,
+          "to_month": null,
+          "monthly_eur": 56.24
+         }
+        ],
+        "monthly_is_estimate": true,
+        "permanence_months": 0,
+        "one_off_eur": 0.0,
+        "one_off_note": null,
+        "total_12m_eur": 674.89,
+        "signature": "signed-by:falsesa:o-19",
+        "valid_until": "2026-11-28T10:00:00Z"
+       },
+       "difference_12m_eur": -108.56
+      }
+     ],
+     "before_monthly_eur": 168.85,
+     "after_monthly_eur": 141.66,
+     "monthly_is_estimate": true,
+     "before_total_12m_eur": 2026.16,
+     "after_total_12m_eur": 1699.89,
+     "difference_12m_eur": -326.27,
+     "contrast": "El Pack Dúo de Falsesa ahorra 26,89 € al año frente a la mejor opción por separado.",
+     "why": "Pagas unos 142 € al mes entre luz y gas, con energía 100 % renovable, la potencia bajada a 3,45 kW y sin permanencia. El pack de Falsesa sale mejor que cualquier otra combinación.",
+     "negotiation_note": "La mejor de 3 combinaciones de luz y gas.",
+     "seals": [
+      {
+       "kind": "identity",
+       "title": "Eres tú",
+       "detail": "La red confirma que autorizas desde la SIM del titular."
+      },
+      {
+       "kind": "authentic_offer",
+       "title": "Oferta auténtica",
+       "detail": "Firmada por Falsesa y firme durante 24 horas."
+      },
+      {
+       "kind": "within_limits",
+       "title": "Tu agente no se sale",
+       "detail": "Respeta tus límites y nada se contrata sin tu toque."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "t": 33.7,
+   "event": {
+    "type": "authorized",
+    "proposal_id": "p-29",
+    "company": "Falsesa"
+   }
+  }
+ ],
+ "keep": [
+  {
+   "t": 0.0,
+   "event": {
+    "type": "reset"
+   }
+  },
+  {
+   "t": 0.6,
+   "event": {
+    "type": "negotiation",
+    "service": "energy",
+    "holder": "David",
+    "source": "form",
+    "text": null,
+    "wishes": {
+     "renewable_only": false,
+     "accept_indexed": false,
+     "max_permanence_months": 24,
+     "adjust_power": true,
+     "consumption_months": 12
+    },
+    "summary": "Luz y gas · precio fijo · potencia ajustable"
+   }
+  },
+  {
+   "t": 2.2,
+   "event": {
+    "type": "step",
+    "text": "Miro qué compañías hablan el protocolo común."
+   }
+  },
+  {
+   "t": 4.0,
+   "event": {
+    "type": "step",
+    "text": "Leo tus contratos de luz y gas y tu consumo."
+   }
+  },
+  {
+   "t": 5.8,
+   "event": {
+    "type": "step",
+    "text": "Pido ofertas firmes de luz, gas y packs con tus preferencias."
+   }
+  },
+  {
+   "t": 7.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-35",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Precio Único",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,165 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 98.67
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1183.99,
+     "signature": "signed-by:mockerdrola:o-35",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 7.9,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-36",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,222 / 0,158 / 0,108 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 93.74
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1124.92,
+     "signature": "signed-by:mockerdrola:o-36",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.2,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-37",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,152 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.19
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1094.3,
+     "signature": "signed-by:falsesa:o-37",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.5,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-38",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Tres Tramos",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,212 / 0,145 / 0,100 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.76,
+     "signature": "signed-by:falsesa:o-38",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 8.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-39",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Verde",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,150 / 0,104 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.92
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1079.03,
+     "signature": "signed-by:falsesa:o-39",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 9.1,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-40",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Mercado",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Indexado (mercado + 0,015 €/kWh)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 87.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1055.8,
+     "signature": "signed-by:falsesa:o-40",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 9.4,
+   "event": {
+    "type": "excluded",
+    "company": "Falsesa",
+    "offer_id": "o-40",
+    "service": "electricity",
+    "pack": null,
+    "reason": "El precio sigue al mercado mayorista y no has aceptado tarifas indexadas"
+   }
+  },
+  {
+   "t": 9.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-41",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,215 / 0,145 / 0,098 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 85.33
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1023.95,
+     "signature": "signed-by:fakturgy:o-41",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-42",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Ahorro Verde 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,228 / 0,158 / 0,110 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "Renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 91.63
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1099.53,
+     "signature": "signed-by:fakturgy:o-42",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-43",
+     "service": "electricity",
+     "company": "Repsmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Tarifa Energía Barata 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,1335 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.89
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1006.64,
+     "signature": "signed-by:repsmock:o-43",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": true
+    }
+   }
+  },
+  {
+   "t": 10.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-44",
+     "service": "electricity",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "PVPC (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "PVPC (regulado)"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 81.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 975.43,
+     "signature": "signed-by:reference:o-44",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 10.9,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-44",
+    "service": "electricity",
+    "pack": null,
+    "reason": "El precio sigue al mercado mayorista y no has aceptado tarifas indexadas"
+   }
+  },
+  {
+   "t": 11.2,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-45",
+     "service": "gas",
+     "company": "Mockerdrola",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Tarifa Fija",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0635 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "9,20 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 65.29
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 783.45,
+     "signature": "signed-by:mockerdrola:o-45",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.5,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-46",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Fijo",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,060 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 61.6
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 739.19,
+     "signature": "signed-by:falsesa:o-46",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 11.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-47",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Ahorro 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0573 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 58.68
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 704.17,
+     "signature": "signed-by:fakturgy:o-47",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 12.1,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-48",
+     "service": "gas",
+     "company": "Comercializadora de referencia",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "TUR 2 (tarifa regulada)",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "TUR (regulada, se revisa cada trimestre)"
+      },
+      {
+       "label": "Término fijo",
+       "value": "5,66 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 46.44
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 557.24,
+     "signature": "signed-by:reference:o-48",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 12.4,
+   "event": {
+    "type": "excluded",
+    "company": "Comercializadora de referencia",
+    "offer_id": "o-48",
+    "service": "gas",
+    "pack": null,
+    "reason": "El precio regulado se revisa cada trimestre y no has aceptado tarifas indexadas o reguladas"
+   }
+  },
+  {
+   "t": 12.7,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-49",
+     "service": "gas",
+     "company": "Galmock",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Sin Permanencia",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,056 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,00 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.75
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 692.95,
+     "signature": "signed-by:galmock:o-49",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 13.0,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-50",
+     "service": "gas",
+     "company": "Fakenosa",
+     "kind": "catalog",
+     "kind_label": "Precio público",
+     "plan": "Gas Precio Fijo 12",
+     "pack": null,
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,053 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "6,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 53.98
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 647.75,
+     "signature": "signed-by:fakenosa:o-50",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": true
+    }
+   }
+  },
+  {
+   "t": 13.3,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-52",
+     "service": "electricity",
+     "company": "Mockerdrola",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Tres Tramos",
+     "pack": {
+      "id": "k-51",
+      "name": "Pack Luz y Gas"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2109 / 0,1501 / 0,1026 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Luz y Gas: luz y gas con Mockerdrola"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 89.84
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1078.06,
+     "signature": "signed-by:mockerdrola:o-52",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 13.6,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-53",
+     "service": "gas",
+     "company": "Mockerdrola",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Tarifa Fija",
+     "pack": {
+      "id": "k-51",
+      "name": "Pack Luz y Gas"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0571 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "9,20 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Luz y Gas: luz y gas con Mockerdrola"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 60.09
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 721.1,
+     "signature": "signed-by:mockerdrola:o-53",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 13.9,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-55",
+     "service": "electricity",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Tres Tramos",
+     "pack": {
+      "id": "k-54",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,1993 / 0,1363 / 0,094 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.59
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 1003.07,
+     "signature": "signed-by:falsesa:o-55",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 14.2,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-56",
+     "service": "gas",
+     "company": "Falsesa",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Fijo",
+     "pack": {
+      "id": "k-54",
+      "name": "Pack Dúo"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0534 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "8,50 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Dúo: luz y gas con Falsesa"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 56.24
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 0,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 674.89,
+     "signature": "signed-by:falsesa:o-56",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 14.5,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-58",
+     "service": "electricity",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Tarifa Ahorro 12",
+     "pack": {
+      "id": "k-57",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Tres tramos 0,2085 / 0,1406 / 0,0951 €/kWh"
+      },
+      {
+       "label": "Potencia",
+       "value": "3,45 kW"
+      },
+      {
+       "label": "Origen",
+       "value": "No renovable"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 83.13
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 997.54,
+     "signature": "signed-by:fakturgy:o-58",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 14.8,
+   "event": {
+    "type": "offer",
+    "round": "first",
+    "offer": {
+     "id": "o-59",
+     "service": "gas",
+     "company": "Fakturgy",
+     "kind": "pack",
+     "kind_label": "Pack luz y gas",
+     "plan": "Gas Ahorro 12",
+     "pack": {
+      "id": "k-57",
+      "name": "Pack Ahorro Luz y Gas 12"
+     },
+     "highlights": [
+      {
+       "label": "Precio",
+       "value": "Fijo 0,0562 €/kWh"
+      },
+      {
+       "label": "Término fijo",
+       "value": "7,90 €/mes"
+      },
+      {
+       "label": "Consumo",
+       "value": "8.052 kWh al año, 63 % calefacción"
+      },
+      {
+       "label": "Pack",
+       "value": "Pack Ahorro Luz y Gas 12: luz y gas con Fakturgy"
+      }
+     ],
+     "monthly_schedule": [
+      {
+       "from_month": 1,
+       "to_month": null,
+       "monthly_eur": 57.79
+      }
+     ],
+     "monthly_is_estimate": true,
+     "permanence_months": 12,
+     "one_off_eur": 0.0,
+     "one_off_note": null,
+     "total_12m_eur": 693.45,
+     "signature": "signed-by:fakturgy:o-59",
+     "valid_until": "2026-11-28T10:00:00Z",
+     "current": false
+    }
+   }
+  },
+  {
+   "t": 15.1,
+   "event": {
+    "type": "combinations",
+    "round": "first",
+    "today_total_12m_eur": 1654.39,
+    "today_monthly_eur": 137.87,
+    "combinations": [
+     {
+      "id": "c-60",
+      "rank": 1,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Repsmock y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-43",
+        "company": "Repsmock",
+        "plan": "Tarifa Energía Barata 12",
+        "monthly_eur": 83.89,
+        "total_12m_eur": 1006.64
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-50",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 137.87,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1654.39,
+      "difference_12m_eur": 0.0,
+      "behind_best_eur": 0.0,
+      "current": true
+     },
+     {
+      "id": "c-61",
+      "rank": 2,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-55",
+        "company": "Falsesa",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 83.59,
+        "total_12m_eur": 1003.07
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-56",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 139.83,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1677.96,
+      "difference_12m_eur": 23.57,
+      "behind_best_eur": 23.57,
+      "current": false
+     },
+     {
+      "id": "c-62",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-58",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro 12",
+        "monthly_eur": 83.13,
+        "total_12m_eur": 997.54
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-59",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 140.92,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1690.99,
+      "difference_12m_eur": 36.6,
+      "behind_best_eur": 36.6,
+      "current": false
+     },
+     {
+      "id": "c-63",
+      "rank": 4,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Luz y Gas de Mockerdrola",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-52",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 89.84,
+        "total_12m_eur": 1078.06
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-53",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "monthly_eur": 60.09,
+        "total_12m_eur": 721.1
+       }
+      ],
+      "monthly_eur": 149.93,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1799.16,
+      "difference_12m_eur": 144.77,
+      "behind_best_eur": 144.77,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-61",
+    "best_split_id": "c-60",
+    "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa)."
+   }
+  },
+  {
+   "t": 16.3,
+   "event": {
+    "type": "step",
+    "text": "Enseño las ofertas válidas a tu compañía por si mejora."
+   }
+  },
+  {
+   "t": 18.1,
+   "event": {
+    "type": "combinations",
+    "round": "counter",
+    "today_total_12m_eur": 1654.39,
+    "today_monthly_eur": 137.87,
+    "combinations": [
+     {
+      "id": "c-60",
+      "rank": 1,
+      "kind": "split",
+      "kind_label": "Por separado",
+      "title": "Luz con Repsmock y gas con Fakenosa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-43",
+        "company": "Repsmock",
+        "plan": "Tarifa Energía Barata 12",
+        "monthly_eur": 83.89,
+        "total_12m_eur": 1006.64
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-50",
+        "company": "Fakenosa",
+        "plan": "Gas Precio Fijo 12",
+        "monthly_eur": 53.98,
+        "total_12m_eur": 647.75
+       }
+      ],
+      "monthly_eur": 137.87,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1654.39,
+      "difference_12m_eur": 0.0,
+      "behind_best_eur": 0.0,
+      "current": true
+     },
+     {
+      "id": "c-61",
+      "rank": 2,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Dúo de Falsesa",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-55",
+        "company": "Falsesa",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 83.59,
+        "total_12m_eur": 1003.07
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-56",
+        "company": "Falsesa",
+        "plan": "Gas Fijo",
+        "monthly_eur": 56.24,
+        "total_12m_eur": 674.89
+       }
+      ],
+      "monthly_eur": 139.83,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1677.96,
+      "difference_12m_eur": 23.57,
+      "behind_best_eur": 23.57,
+      "current": false
+     },
+     {
+      "id": "c-62",
+      "rank": 3,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Ahorro Luz y Gas 12 de Fakturgy",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-58",
+        "company": "Fakturgy",
+        "plan": "Tarifa Ahorro 12",
+        "monthly_eur": 83.13,
+        "total_12m_eur": 997.54
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-59",
+        "company": "Fakturgy",
+        "plan": "Gas Ahorro 12",
+        "monthly_eur": 57.79,
+        "total_12m_eur": 693.45
+       }
+      ],
+      "monthly_eur": 140.92,
+      "monthly_is_estimate": true,
+      "permanence_months": 12,
+      "total_12m_eur": 1690.99,
+      "difference_12m_eur": 36.6,
+      "behind_best_eur": 36.6,
+      "current": false
+     },
+     {
+      "id": "c-63",
+      "rank": 4,
+      "kind": "pack",
+      "kind_label": "Pack",
+      "title": "Pack Luz y Gas de Mockerdrola",
+      "parts": [
+       {
+        "service": "electricity",
+        "offer_id": "o-52",
+        "company": "Mockerdrola",
+        "plan": "Tarifa Tres Tramos",
+        "monthly_eur": 89.84,
+        "total_12m_eur": 1078.06
+       },
+       {
+        "service": "gas",
+        "offer_id": "o-53",
+        "company": "Mockerdrola",
+        "plan": "Gas Tarifa Fija",
+        "monthly_eur": 60.09,
+        "total_12m_eur": 721.1
+       }
+      ],
+      "monthly_eur": 149.93,
+      "monthly_is_estimate": true,
+      "permanence_months": 0,
+      "total_12m_eur": 1799.16,
+      "difference_12m_eur": 144.77,
+      "behind_best_eur": 144.77,
+      "current": false
+     }
+    ],
+    "best_pack_id": "c-61",
+    "best_split_id": "c-60",
+    "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa)."
+   }
+  },
+  {
+   "t": 19.3,
+   "event": {
+    "type": "step",
+    "text": "Te preparo la propuesta para que la revises."
+   }
+  },
+  {
+   "t": 21.1,
+   "event": {
+    "type": "proposal",
+    "proposal": {
+     "id": "p-68",
+     "service": "energy",
+     "wishes_summary": "Luz y gas · precio fijo · potencia ajustable",
+     "kind": "keep",
+     "title": "Lo que ya tienes es lo mejor para lo que pides",
+     "changes": [],
+     "before_monthly_eur": 137.87,
+     "after_monthly_eur": 137.87,
+     "monthly_is_estimate": true,
+     "before_total_12m_eur": 1654.39,
+     "after_total_12m_eur": 1654.39,
+     "difference_12m_eur": 0.0,
+     "contrast": "Por separado ahorras 23,57 € al año frente al mejor pack (Pack Dúo de Falsesa).",
+     "why": "Pagas unos 138 € al mes entre luz y gas, con 12 meses de permanencia en los dos. Lo que ya tienes, por separado, es lo mejor para lo que pides: ahorras 23,57 € al año frente al mejor pack y ninguna otra combinación te mejora.",
+     "negotiation_note": "La mejor de 4 combinaciones de luz y gas.",
+     "seals": [
+      {
+       "kind": "identity",
+       "title": "Eres tú",
+       "detail": "La red confirma que autorizas desde la SIM del titular."
+      },
+      {
+       "kind": "within_limits",
+       "title": "Tu agente no se sale",
+       "detail": "Respeta tus límites y nada se contrata sin tu toque."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

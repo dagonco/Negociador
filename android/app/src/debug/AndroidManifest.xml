@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug only: renders one screen state from sample data, no server needed. -->
+        <activity android:name=".StatePreviewActivity" android:exported="true" />
+    </application>
+</manifest>

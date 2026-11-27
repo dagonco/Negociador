@@ -1,0 +1,1 @@
+The `wishes` object has these fields: `fiber_mbps` (0, 300, 600 or 1000), `mobile_lines` (0 to 5, all alike), `mobile_data` ("20gb" or "unlimited"), `tv` ("none", "series", "football" or "full"), `max_permanence_months` (0, 12 or 24; 24 means any) and `max_monthly_eur` (a number, or null for no limit). Always send every field.

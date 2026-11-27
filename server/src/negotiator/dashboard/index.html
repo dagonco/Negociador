@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lo que pasa en el mercado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<div id="conn" class="conn" title="Conexión con el mercado"></div>
+<main id="app" class="idle">
+
+  <section id="idle" class="idle-panel">
+    <div class="idle-dot"></div>
+    <h1>Lo que pasa en el mercado</h1>
+    <p>Esperando a que el titular pida algo en su móvil</p>
+  </section>
+
+  <section id="live">
+    <div class="live-left">
+      <header class="head">
+        <h1>Lo que pasa en el mercado</h1>
+        <div id="request" class="request"></div>
+      </header>
+
+      <div id="ticker" class="ticker" aria-live="polite">
+        <span id="ticker-label" class="ticker-label">El agente</span>
+        <span id="ticker-text" class="ticker-text"></span>
+      </div>
+
+      <section id="keep" class="keep" hidden aria-live="polite"></section>
+
+      <section id="versus" class="versus" hidden aria-live="polite"></section>
+
+      <section class="rank">
+        <div class="rank-head">
+          <h2 id="rank-title">Clasificación por coste el primer año</h2>
+          <span id="rank-today" class="rank-today"></span>
+        </div>
+        <ol id="ranking" class="ranking"></ol>
+      </section>
+    </div>
+
+    <section class="market">
+      <h2>Lo que ofrece cada compañía</h2>
+      <div class="cols">
+        <div id="col-a" class="col"></div>
+        <div id="col-b" class="col"></div>
+      </div>
+    </section>
+  </section>
+
+  <section id="how" class="how">
+    <div id="sheet" class="sheet">
+      <header class="how-head">
+        <div>
+          <h1>Cómo funciona</h1>
+          <p>Tu agente negocia por ti con todas las compañías. Tú decides.</p>
+        </div>
+        <span id="how-live" class="live-chip" hidden><i></i><span id="how-live-text">En directo</span></span>
+      </header>
+
+      <div class="how-main">
+        <div class="how-diagram">
+          <svg class="dg" viewBox="0 0 912 750" role="img"
+               aria-label="Tu móvil habla con tu agente, que negocia con las compañías a través del protocolo común y del mercado">
+            <!-- arrows first: the protocol band is drawn over them, so they go through it -->
+            <g class="ar ar1" data-step="1">
+              <line x1="120" y1="78" x2="120" y2="236"/>
+              <path class="hd" d="M114.5 234 L120 244 L125.5 234 Z"/>
+            </g>
+            <g class="ar ar2" data-step="2">
+              <line x1="120" y1="324" x2="120" y2="574"/>
+              <path class="hd" d="M114.5 572 L120 582 L125.5 572 Z"/>
+            </g>
+            <g class="ar ar3" data-step="3">
+              <line x1="330" y1="582" x2="330" y2="332"/>
+              <path class="hd" d="M324.5 334 L330 324 L335.5 334 Z"/>
+            </g>
+            <g class="ar ar4" data-step="4">
+              <line x1="540" y1="582" x2="540" y2="332"/>
+              <path class="hd" d="M534.5 334 L540 324 L545.5 334 Z"/>
+            </g>
+            <g class="ar ar5" data-step="5">
+              <line x1="330" y1="244" x2="330" y2="86"/>
+              <path class="hd" d="M324.5 88 L330 78 L335.5 88 Z"/>
+            </g>
+            <g class="ar ar6" data-step="6">
+              <line x1="884" y1="78" x2="884" y2="574"/>
+              <path class="hd" d="M878.5 572 L884 582 L889.5 572 Z"/>
+            </g>
+
+            <g class="nd nd-phone">
+              <rect x="0.5" y="0.5" width="911" height="75" rx="16"/>
+              <text x="456" y="28" class="t1">Tu móvil</text>
+              <text x="456" y="48" class="t2">Pides, decides y autorizas con un toque</text>
+              <text x="456" y="65" class="mono">Kotlin + Compose · app Android</text>
+            </g>
+
+            <g id="agent-box" class="nd nd-agent" transform="translate(0 124)" role="button" tabindex="0"
+               aria-haspopup="dialog" aria-expanded="false" aria-controls="agent-panel" aria-label="Tu agente: ver por dentro">
+              <rect x="0.5" y="122.5" width="839" height="75" rx="16"/>
+              <text x="420" y="150" class="t1">Tu agente</text>
+              <text x="420" y="170" class="t2">El modelo de IA, con sus herramientas</text>
+              <text x="420" y="187" class="mono">opencode run · modelo + herramientas MCP</text>
+              <g class="peek" transform="translate(686 144)">
+                <rect width="140" height="30" rx="15"/>
+                <text x="54" y="15.5">Ver por dentro</text>
+                <path class="chev" d="M114 12 L120 18 L126 12"/>
+              </g>
+            </g>
+
+            <g class="band">
+              <rect x="0" y="470" width="840" height="36" rx="18"/>
+              <text x="420" y="488">El protocolo común<tspan class="band-sub">  ·  las mismas reglas para todas las compañías</tspan></text>
+            </g>
+
+            <g class="nd nd-market" transform="translate(0 254)">
+              <rect x="0.5" y="330.5" width="911" height="155" rx="16"/>
+              <text x="17" y="362" class="t1 left">El mercado</text>
+              <text x="888" y="358" class="excl">Fuera de tus límites se excluye</text>
+              <text x="888" y="376" class="mono end">lo aplica el código del mercado, no el modelo</text>
+              <g class="co-box">
+                <rect x="16.5" y="390.5" width="272" height="56" rx="12"/>
+                <text x="152" y="414" class="c1">Telefonía</text>
+                <text x="152" y="434" class="c2">Ofertas firmadas, reglas fijas</text>
+              </g>
+              <g class="co-box">
+                <rect x="320.5" y="390.5" width="272" height="56" rx="12"/>
+                <text x="456" y="414" class="c1">Luz</text>
+                <text x="456" y="434" class="c2">Ofertas firmadas, reglas fijas</text>
+              </g>
+              <g class="co-box">
+                <rect x="624.5" y="390.5" width="272" height="56" rx="12"/>
+                <text x="760" y="414" class="c1">Gas</text>
+                <text x="760" y="434" class="c2">Ofertas firmadas, reglas fijas</text>
+              </g>
+              <text x="456" y="470" class="mono">Python (servicio) · este panel lo cuenta en directo</text>
+            </g>
+
+            <g class="lab lab1" data-step="1" transform="translate(142 160)">
+              <circle r="10.5"/><text class="num">1</text><text x="18" class="lt">pides</text><text x="18" y="16" class="mono">POST /api/goals</text>
+            </g>
+            <g class="lab lab5" data-step="5" transform="translate(352 160)">
+              <circle r="10.5"/><text class="num">5</text><text x="18" class="lt">propuesta</text><text x="18" y="16" class="mono">propose · SSE al móvil</text>
+            </g>
+            <g class="lab lab6" data-step="6" transform="translate(560 160)">
+              <circle r="10.5"/><text class="num">6</text><text x="18" class="lt">autorizas con un toque</text><text x="18" y="16" class="mono">POST /api/proposals/{id}/authorize</text>
+            </g>
+            <text transform="translate(866 326) rotate(-90)" class="bypass" data-step="6">directo, sin tu agente</text>
+            <g class="lab lab2" data-step="2" transform="translate(142 395)">
+              <circle r="10.5"/><text class="num">2</text><text x="18" class="lt">pides ofertas</text><text x="18" y="16" class="mono">request_offers · MCP</text>
+            </g>
+            <g class="lab lab3" data-step="3" transform="translate(352 395)">
+              <circle r="10.5"/><text class="num">3</text><text x="18" class="lt">ofertas firmes</text><text x="18" y="16" class="mono">firmada · 24 h</text>
+            </g>
+            <g class="lab lab4" data-step="4" transform="translate(562 395)">
+              <circle r="10.5"/><text class="num">4</text><text x="18" class="lt">tu compañía intenta retenerte</text><text x="18" y="16" class="mono">request_counteroffers</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside id="model" class="how-model">
+          <h2>Lo que ve el modelo</h2>
+          <p class="m-lead">Solo estas cinco herramientas, por MCP. <b>Ninguna contrata ni firma.</b></p>
+          <ul class="tools">
+            <li data-tool="discover_companies"><code class="sig">discover_companies()</code><span>Las compañías y los servicios que ofrecen.</span></li>
+            <li data-tool="get_current_services"><code class="sig">get_current_services()</code><span>Tu contrato de cada servicio, con su precio ya calculado, y tus deseos de partida (wishes).</span></li>
+            <li data-tool="request_offers"><code class="sig">request_offers(service, wishes)</code><span>Ofertas firmes dentro de tus límites (offers), las excluidas con su motivo (excluded) y quién no ofrece (no_offer). En luz y gas, combinaciones ya ordenadas.</span></li>
+            <li data-tool="request_counteroffers"><code class="sig">request_counteroffers()</code><span>Lo que mejora tu compañía actual para retenerte (counter_offers), o por qué no llega.</span></li>
+            <li data-tool="propose"><code class="sig">propose(why, offer_id | combination_id)</code><span>Manda la elegida y su porqué al móvil. Solo tú la autorizas.</span></li>
+          </ul>
+          <div class="calls">
+            <h3>Llamadas del agente</h3>
+            <ol id="calls" class="call-log"></ol>
+          </div>
+        </aside>
+      </div>
+
+
+      <!-- "Tu agente por dentro": opens over the sheet from the "Tu agente" box (dashboard.js: setAgentPanel) -->
+      <div id="agent-panel" class="agent-panel" hidden role="dialog" aria-modal="true" aria-labelledby="ap-title">
+        <div class="ap-card">
+          <header class="ap-head">
+            <div>
+              <h2 id="ap-title">Tu agente por dentro</h2>
+              <p>Un producto que ya existe (OpenCode), sin pantalla y sin modificar: solo ve las herramientas del mercado.</p>
+            </div>
+            <button id="agent-close" class="ap-close" type="button" aria-label="Cerrar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+            </button>
+          </header>
+
+          <div class="ap-agent">
+            <span class="ap-tag">Tu agente</span>
+
+            <article class="ap-box ap-orq">
+              <h3>Orquestador <small>Python, dentro del servidor</small></h3>
+              <ul>
+                <li>Un objetivo a la vez, con un tope de 150 s</li>
+                <li class="ap-key"><b>Guarda el mandato:</b> los deseos del formulario son definitivos</li>
+                <li>Reenvía cada paso al móvil (SSE) y cierra al llegar la propuesta</li>
+              </ul>
+            </article>
+            <div class="fl"><span class="fl-t">construye</span><i class="fl-a"></i></div>
+
+            <article class="ap-box ap-prompt">
+              <h3>Instrucciones <small>prompt</small></h3>
+              <ul>
+                <li><b>Formulario:</b> la plantilla de su servicio, con tus deseos definitivos</li>
+                <li><b>Frase:</b> unas instrucciones generales; el agente elige el servicio y traduce la frase a deseos</li>
+                <li>Siempre: «escribe una frase corta antes de cada acción»: son los pasos que ves</li>
+              </ul>
+            </article>
+            <div class="fl"><span class="fl-t">lanza</span><i class="fl-a"></i></div>
+
+            <article class="ap-box ap-oc">
+              <h3>OpenCode sin pantalla</h3>
+              <code class="ap-cmd">opencode run <span class="nb">--standalone</span> <span class="nb">--format json</span> <span class="nb">--auto</span> <span class="nb">--archived</span> <span class="nb">-m &lt;modelo&gt;</span></code>
+              <p class="ap-sub">Carpeta temporal vacía; sin config del proyecto ni reglas globales</p>
+              <div class="ap-inner">
+                <div class="ap-mini ap-key-card">
+                  <h4><code>opencode.json</code></h4>
+                  <p class="ap-strong">Herramientas propias: todas apagadas</p>
+                  <ul class="ap-off">
+                    <li>shell</li><li>ficheros</li><li>búsqueda</li><li>web</li><li>subagentes</li>
+                  </ul>
+                  <p>Única conexión: MCP <code>negotiator</code></p>
+                </div>
+                <div class="ap-mini">
+                  <h4>Modelo de IA</h4>
+                  <code class="ap-model">cdo-ai/<wbr><span class="nb">claude-cdo-gp-t-6-luna</span></code>
+                  <p>Por el gateway del trabajo (plugin corporativo)</p>
+                  <p>Cambiable con <code>NEGOTIATOR_MODEL</code></p>
+                </div>
+              </div>
+            </article>
+            <div class="fl"><span class="fl-t">una línea JSON por evento</span><i class="fl-a"></i></div>
+
+            <article class="ap-box ap-reader">
+              <h3>Lector de salida</h3>
+              <ul>
+                <li><code>"text"</code> → un paso en el móvil (vuelve por el orquestador)</li>
+                <li><code>"error"</code> → fallo: el móvil lo muestra</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="ap-out">
+            <div class="fl v ap-mcp">
+              <span class="fl-t">El modelo solo puede llamar a las herramientas MCP<br><code>HTTP a 127.0.0.1:8080/mcp, el mismo proceso que el mercado</code></span><i class="fl-a"></i>
+            </div>
+            <article class="ap-box ap-proto">
+              <h3>El protocolo <small>5 herramientas</small></h3>
+              <p class="ap-tools"><code>discover_companies</code> · <code>get_current_services</code> · <code>request_offers</code> · <code>request_counteroffers</code> · <code>propose</code></p>
+            </article>
+            <div class="fl ap-to-market"><i class="fl-a"></i></div>
+            <article class="ap-box ap-market">
+              <h3>El mercado <small>código</small></h3>
+              <p>Excluye, firma, calcula y contrata solo con tu toque</p>
+            </article>
+            <div class="ap-keys">
+              <h3>Lo que importa</h3>
+              <p><b>Las herramientas de OpenCode están todas apagadas:</b> no tiene shell, ficheros, búsqueda, web ni subagentes. Solo la conexión MCP.</p>
+              <p><b>El mandato lo guarda el código, no el modelo:</b> el orquestador y el mercado aplican tus límites, y el modelo no puede saltárselos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="dashboard.js"></script>
+</body>
+</html>
